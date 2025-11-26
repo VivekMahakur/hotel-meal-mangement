@@ -1,0 +1,65 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports - Hotel Meal Management</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>
+<body>
+    <header class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <span class="logo-text">Hotel Dining</span>
+            </div>
+            <nav class="navbar-nav">
+                <a href="admin-dashboard.html" class="nav-link">Dashboard</a>
+                <a href="admin-report.html" class="nav-link active">Reports</a>
+                <a href="index.html" class="nav-link">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="admin-page">
+        <div class="admin-container">
+            <h1 class="page-title">Reports Center</h1>
+
+            <section class="report-selection">
+                <h2 class="section-title">Select Report Type</h2>
+                <div class="report-buttons">
+                    <a href="{%url 'admin_report_daily'%}" class="report-btn">
+                        <span class="report-icon">📅</span>
+                        <span class="report-name">Daily Report</span>
+                        <span class="report-desc">Today's meal attendance</span>
+                    </a>
+                    <a href="{%url 'admin_report_complete'%}" class="report-btn">
+                        <span class="report-icon">📊</span>
+                        <span class="report-name">Complete Report</span>
+                        <span class="report-desc">Multi-date analysis</span>
+                    </a>
+                </div>
+            </section>
+
+            <section class="report-info">
+                <h2 class="section-title">Report Information</h2>
+                <div class="info-box">
+                    <h3>Daily Report</h3>
+                    <p>Shows meal attendance for today including lunch and dinner services. Color-coded by presence (P) and absence (A).</p>
+                </div>
+                <div class="info-box">
+                    <h3>Complete Report</h3>
+                    <p>Comprehensive multi-date table showing attendance patterns across multiple days with detailed meal tracking.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Hotel Meal Management System. All rights reserved.</p>
+    </footer>
+</body>
+</html>

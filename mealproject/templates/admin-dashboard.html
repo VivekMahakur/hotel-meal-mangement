@@ -1,0 +1,129 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Hotel Meal Management</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>
+<body>
+    <header class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <span class="logo-text">Hotel Dining</span>
+            </div>
+            <nav class="navbar-nav">
+                <a href="{% url 'admin_dashboard' %}" class="nav-link active">Dashboard</a>
+                <a href="{%url 'admin_report'%}" class="nav-link">Reports</a>
+                <a href="index.html" class="nav-link">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="admin-page">
+        <div class="admin-container">
+            <h1 class="page-title">Administrator Dashboard</h1>
+
+            <section class="summary-cards">
+                <div class="summary-card">
+                    <div class="card-icon">🍽️</div>
+                    <div class="card-content">
+                        <p class="card-label">Dining Today</p>
+                        <p class="card-value">156</p>
+                    </div>
+                </div>
+                <div class="summary-card">
+                    <div class="card-icon">📦</div>
+                    <div class="card-content">
+                        <p class="card-label">Parcel Requests</p>
+                        <p class="card-value">24</p>
+                    </div>
+                </div>
+                <div class="summary-card">
+                    <div class="card-icon">❌</div>
+                    <div class="card-content">
+                        <p class="card-label">Cancelled</p>
+                        <p class="card-value">8</p>
+                    </div>
+                </div>
+                <div class="summary-card">
+                    <div class="card-icon">👥</div>
+                    <div class="card-content">
+                        <p class="card-label">Total Users</p>
+                        <p class="card-value">287</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="users-section">
+                <h2 class="section-title">Registered Users</h2>
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>User ID</th>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Room</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td data-label="User ID">001</td>
+                                <td data-label="Name">John Anderson</td>
+                                <td data-label="Email">john.anderson@hotel.com</td>
+                                <td data-label="Room">405</td>
+                                <td data-label="Status"><span class="badge badge-active">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td data-label="User ID">002</td>
+                                <td data-label="Name">Sarah Mitchell</td>
+                                <td data-label="Email">sarah.mitchell@hotel.com</td>
+                                <td data-label="Room">312</td>
+                                <td data-label="Status"><span class="badge badge-active">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td data-label="User ID">003</td>
+                                <td data-label="Name">Michael Chen</td>
+                                <td data-label="Email">michael.chen@hotel.com</td>
+                                <td data-label="Room">507</td>
+                                <td data-label="Status"><span class="badge badge-active">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td data-label="User ID">004</td>
+                                <td data-label="Name">Emma Rodriguez</td>
+                                <td data-label="Email">emma.rodriguez@hotel.com</td>
+                                <td data-label="Room">218</td>
+                                <td data-label="Status"><span class="badge badge-inactive">Inactive</span></td>
+                            </tr>
+                            <tr>
+                                <td data-label="User ID">005</td>
+                                <td data-label="Name">David Thompson</td>
+                                <td data-label="Email">david.thompson@hotel.com</td>
+                                <td data-label="Room">614</td>
+                                <td data-label="Status"><span class="badge badge-active">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td data-label="User ID">006</td>
+                                <td data-label="Name">Lisa Patterson</td>
+                                <td data-label="Email">lisa.patterson@hotel.com</td>
+                                <td data-label="Room">405</td>
+                                <td data-label="Status"><span class="badge badge-active">Active</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Hotel Meal Management System. All rights reserved.</p>
+    </footer>
+</body>
+</html>

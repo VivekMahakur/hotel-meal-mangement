@@ -1,0 +1,104 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard - Hotel Meal Management</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>
+<body>
+    <header class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <span class="logo-text">Hotel Dining</span>
+            </div>
+            <nav class="navbar-nav">
+                <a href="user-dashboard.html" class="nav-link active">My Meals</a>
+                <a href="user-history.html" class="nav-link">History</a>
+                <a href="index.html" class="nav-link">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="user-page">
+        <div class="user-container">
+            <h1 class="page-title">Your Meal Dashboard</h1>
+            <p class="user-greeting">Welcome back, Guest #001</p>
+
+            <section class="meal-counters">
+                <div class="counter-card">
+                    <div class="counter-icon">🍽️</div>
+                    <div class="counter-content">
+                        <p class="counter-label">Lunch Credits</p>
+                        <p class="counter-number">12</p>
+                    </div>
+                </div>
+                <div class="counter-card">
+                    <div class="counter-icon">🍷</div>
+                    <div class="counter-content">
+                        <p class="counter-label">Dinner Credits</p>
+                        <p class="counter-number">10</p>
+                    </div>
+                </div>
+                <div class="counter-card">
+                    <div class="counter-icon">📊</div>
+                    <div class="counter-content">
+                        <p class="counter-label">Total Available</p>
+                        <p class="counter-number">22</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="today-meals">
+                <h2 class="section-title">Today's Meals</h2>
+                <div class="meals-grid">
+                    <div class="meal-card">
+                        <div class="meal-time">Lunch</div>
+                        <div class="meal-details">
+                            <p class="meal-course">Main Course</p>
+                            <p class="meal-description">Grilled Salmon with Asparagus</p>
+                            <p class="meal-time-slot">12:00 PM - 2:00 PM</p>
+                        </div>
+                        <button class="btn btn-small btn-primary">Confirm</button>
+                    </div>
+                    <div class="meal-card">
+                        <div class="meal-time">Dinner</div>
+                        <div class="meal-details">
+                            <p class="meal-course">Appetizer & Main</p>
+                            <p class="meal-description">Filet Mignon with Truffle Oil</p>
+                            <p class="meal-time-slot">7:00 PM - 9:00 PM</p>
+                        </div>
+                        <button class="btn btn-small btn-primary">Confirm</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="meal-options">
+                <h2 class="section-title">Meal Preferences</h2>
+                <div class="options-grid">
+                    <button class="option-btn">
+                        <span class="option-icon">🍽️</span>
+                        <span class="option-text">Dining In Room</span>
+                    </button>
+                    <button class="option-btn">
+                        <span class="option-icon">📦</span>
+                        <span class="option-text">Parcel Delivery</span>
+                    </button>
+                    <button class="option-btn">
+                        <span class="option-icon">❌</span>
+                        <span class="option-text">Cancel Meal</span>
+                    </button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Hotel Meal Management System. All rights reserved.</p>
+    </footer>
+</body>
+</html>

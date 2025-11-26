@@ -1,0 +1,68 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Meal Management - Premium Service</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>
+<body>
+    <header class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <span class="logo-text">Hotel Dining</span>
+            </div>
+            <nav class="navbar-nav">
+                <a href="{% url 'home' %}" class="nav-link active">Home</a>
+                <a href="{% url 'login' %}" class="nav-link">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="landing-page">
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Premium Meal Management</h1>
+                <p class="hero-subtitle">Elevate your hotel dining experience with seamless meal organization and management</p>
+                <div class="hero-buttons">
+                    <a href="{%url 'admin_dashboard'%}" class="btn btn-primary">Admin Panel</a>
+                    <a href="{%url 'user_dashboard'%}" class="btn btn-secondary">Guest Portal</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="features-container">
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3 class="feature-title">Analytics</h3>
+                    <p class="feature-text">Track meal preferences, attendance, and dining patterns with comprehensive reports</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👥</div>
+                    <h3 class="feature-title">User Management</h3>
+                    <p class="feature-text">Easily manage guests, dietary preferences, and meal allocations</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🍽️</div>
+                    <h3 class="feature-title">Meal Services</h3>
+                    <p class="feature-text">Dining, parcel meals, and cancellations all in one centralized platform</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <h2 class="cta-title">Ready to Transform Your Dining Management?</h2>
+            <a href="login.html" class="btn btn-primary">Get Started</a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Hotel Meal Management System. All rights reserved.</p>
+    </footer>
+</body>
+</html>

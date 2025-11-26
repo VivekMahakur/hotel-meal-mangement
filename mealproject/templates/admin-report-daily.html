@@ -1,0 +1,127 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Report - Hotel Meal Management</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>
+<body>
+    <header class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <span class="logo-text">Hotel Dining</span>
+            </div>
+            <nav class="navbar-nav">
+                <a href="admin-dashboard.html" class="nav-link">Dashboard</a>
+                <a href="admin-report.html" class="nav-link">Reports</a>
+                <a href="index.html" class="nav-link">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="admin-page">
+        <div class="admin-container">
+            <h1 class="page-title">Daily Meal Report</h1>
+            <p class="report-date">Date: November 24, 2024</p>
+
+            <section class="report-section">
+                <div class="table-responsive">
+                    <table class="data-table report-table">
+                        <thead>
+                            <tr>
+                                <th>UID</th>
+                                <th>Name</th>
+                                <th>Lunch</th>
+                                <th>Dinner</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td data-label="UID">001</td>
+                                <td data-label="Name">John Anderson</td>
+                                <td data-label="Lunch"><span class="status-dining">Dining</span></td>
+                                <td data-label="Dinner"><span class="status-dining">Dining</span></td>
+                            </tr>
+                            <tr>
+                                <td data-label="UID">002</td>
+                                <td data-label="Name">Sarah Mitchell</td>
+                                <td data-label="Lunch"><span class="status-delivery">Delivery</span></td>
+                                <td data-label="Dinner"><span class="status-pickup">Pickup</span></td>
+                            </tr>
+                            <tr>
+                                <td data-label="UID">003</td>
+                                <td data-label="Name">Michael Chen</td>
+                                <td data-label="Lunch"><span class="status-dining">Dining</span></td>
+                                <td data-label="Dinner"><span class="status-delivery">Delivery</span></td>
+                            </tr>
+                            <tr>
+                                <td data-label="UID">004</td>
+                                <td data-label="Name">Emma Rodriguez</td>
+                                <td data-label="Lunch"><span class="status-cancel">Cancel</span></td>
+                                <td data-label="Dinner"><span class="status-cancel">Cancel</span></td>
+                            </tr>
+                            <tr>
+                                <td data-label="UID">005</td>
+                                <td data-label="Name">David Thompson</td>
+                                <td data-label="Lunch"><span class="status-dining">Dining</span></td>
+                                <td data-label="Dinner"><span class="status-pickup">Pickup</span></td>
+                            </tr>
+                            <tr>
+                                <td data-label="UID">006</td>
+                                <td data-label="Name">Lisa Patterson</td>
+                                <td data-label="Lunch"><span class="status-pickup">Pickup</span></td>
+                                <td data-label="Dinner"><span class="status-delivery">Delivery</span></td>
+                            </tr>
+                            <tr>
+                                <td data-label="UID">007</td>
+                                <td data-label="Name">James Wilson</td>
+                                <td data-label="Lunch"><span class="status-dining">Dining</span></td>
+                                <td data-label="Dinner"><span class="status-dining">Dining</span></td>
+                            </tr>
+                            <tr>
+                                <td data-label="UID">008</td>
+                                <td data-label="Name">Karen White</td>
+                                <td data-label="Lunch"><span class="status-delivery">Delivery</span></td>
+                                <td data-label="Dinner"><span class="status-cancel">Cancel</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="report-summary">
+                <div class="summary-stat">
+                    <span class="stat-label">Total Dining</span>
+                    <span class="stat-value">7</span>
+                </div>
+                <div class="summary-stat">
+                    <span class="stat-label">Total Delivery</span>
+                    <span class="stat-value">4</span>
+                </div>
+                <div class="summary-stat">
+                    <span class="stat-label">Total Pickup</span>
+                    <span class="stat-value">3</span>
+                </div>
+                <div class="summary-stat">
+                    <span class="stat-label">Total Cancelled</span>
+                    <span class="stat-value">2</span>
+                </div>
+            </section>
+
+            <div class="report-actions">
+                <button class="btn btn-primary" onclick="window.print()">Print Report</button>
+                <a href="admin-report.html" class="btn btn-secondary">Back to Reports</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Hotel Meal Management System. All rights reserved.</p>
+    </footer>
+</body>
+</html>
